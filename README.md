@@ -4,26 +4,26 @@
 
 ## 今日壁纸
 
-[![Bridges through time](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![Skimming the sea](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-**日期：** 2026-11-28
+**日期：** 2026-11-29
 **区域：** en-US
-**描述：** Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)
+**描述：** Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)
 
 ## 最新壁纸
 
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
+| 2026-11-29 | en-US | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-11-29 | zh-CN | ![](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-11-29 | ja-JP | ![](https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-11-28 | en-US | ![](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-11-28 | zh-CN | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-11-28 | ja-JP | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-11-28 | de-DE | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_DE-DE0389158683_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SommaroyBridge_DE-DE0389158683_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-11-28 | fr-FR | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-11-27 | en-US | ![](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-11-27 | zh-CN | ![](https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-11-27 | ja-JP | ![](https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-11-27 | de-DE | ![](https://www.bing.com/th?id=OHR.VltavaPrague_DE-DE9849101774_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.VltavaPrague_DE-DE9849101774_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-11-27 | fr-FR | ![](https://www.bing.com/th?id=OHR.VltavaPrague_FR-FR4286783845_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.VltavaPrague_FR-FR4286783845_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-11-26 | en-US | ![](https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-11-26 | zh-CN | ![](https://www.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FaceCanyon_ZH-CN9505064248_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
