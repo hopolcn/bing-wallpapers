@@ -1,5 +1,33 @@
 [
   {
+    "id": "de-DE:2026-11-30:007c1a02ff4cb6b293bd5d58adbce63b",
+    "region": "de-DE",
+    "date": "2026-11-30",
+    "title": "Kaiserliches Reich",
+    "copyright": "Kaiserpinguine, Königin-Maud-Land, Antarktis (© Stefan Christmann/Nature Picture Library)",
+    "copyrightLink": "https://www.bing.com/search?q=Antarktis-Tag&form=hpcapt&filters=HpDate%3a%2220261130_2300%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Kaiserliches%20Reich",
+    "createdAt": "2026-12-01T06:45:18.784Z",
+    "updatedAt": "2026-12-01T06:45:18.784Z"
+  },
+  {
+    "id": "de-DE:2026-11-29:600333b71334d2efad913d60bda0fd5b",
+    "region": "de-DE",
+    "date": "2026-11-29",
+    "title": "Landschaft in Bewegung",
+    "copyright": "Der Quiraing, Trotternish, Isle of Skye, Schottland (© Matt Anderson Photography/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=Sankt-Andreas-Tag&form=hpcapt&filters=HpDate%3a%2220261129_2300%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.QuiraingSkye_DE-DE2362722760_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.QuiraingSkye_DE-DE2362722760_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.QuiraingSkye_DE-DE2362722760_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Landschaft%20in%20Bewegung",
+    "createdAt": "2026-12-01T06:45:18.784Z",
+    "updatedAt": "2026-12-01T06:45:18.784Z"
+  },
+  {
     "id": "de-DE:2026-11-28:5e0276a6c7d24e959574ea19f6c2b59a",
     "region": "de-DE",
     "date": "2026-11-28",
@@ -11,7 +39,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SommaroyBridge_DE-DE0389158683_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Br%C3%BCcken%20schlagen",
     "createdAt": "2026-11-29T22:39:08.391Z",
-    "updatedAt": "2026-11-29T22:39:08.391Z"
+    "updatedAt": "2026-12-01T06:45:18.789Z"
   },
   {
     "id": "de-DE:2026-11-27:ca4acc1151f4d08c56378a4926ef9ea5",
@@ -25,7 +53,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.VltavaPrague_DE-DE9849101774_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Br%C3%BCcken%20in%20die%20Vergangenheit",
     "createdAt": "2026-11-28T00:00:19.377Z",
-    "updatedAt": "2026-11-29T22:39:08.394Z"
+    "updatedAt": "2026-12-01T06:45:18.789Z"
   },
   {
     "id": "de-DE:2026-11-26:9c6a7c694754fb6af48d2889cbc79067",
@@ -39,7 +67,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FaceCanyon_DE-DE8985806432_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Streifen%20in%20Grau%20und%20Gold",
     "createdAt": "2026-11-27T00:32:48.274Z",
-    "updatedAt": "2026-11-29T22:39:08.394Z"
+    "updatedAt": "2026-12-01T06:45:18.789Z"
   },
   {
     "id": "de-DE:2026-11-25:1b52ecd6a7d4b0e192c9ebfc50dc3ec8",
@@ -53,7 +81,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.RFHilo_DE-DE3182652312_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Wo%20Regenbogen%20fallen",
     "createdAt": "2026-11-26T00:16:08.735Z",
-    "updatedAt": "2026-11-29T22:39:08.394Z"
+    "updatedAt": "2026-12-01T06:45:18.789Z"
   },
   {
     "id": "de-DE:2026-11-24:0fad4c5de1561083b355c0af491b8436",
@@ -67,7 +95,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SunsetPoint_DE-DE0548911114_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Schneefall%20im%20S%C3%BCdwesten",
     "createdAt": "2026-11-25T00:36:54.189Z",
-    "updatedAt": "2026-11-29T22:39:08.394Z"
+    "updatedAt": "2026-12-01T06:45:18.789Z"
   },
   {
     "id": "de-DE:2026-11-23:b2b78b437c78d3157e123d3df1ac6c4a",
@@ -81,7 +109,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_DE-DE7485834001_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Herbstliche%20Tarnung",
     "createdAt": "2026-11-24T02:52:56.176Z",
-    "updatedAt": "2026-11-29T22:39:08.394Z"
+    "updatedAt": "2026-12-01T06:45:18.789Z"
   },
   {
     "id": "de-DE:2026-11-22:732c3d5ced8276f0e4697d1aebb5d523",

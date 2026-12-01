@@ -4,26 +4,26 @@
 
 ## 今日壁纸
 
-[![Skimming the sea](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![Skye's sliding landscape](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-**日期：** 2026-11-29
+**日期：** 2026-11-30
 **区域：** en-US
-**描述：** Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)
+**描述：** The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)
 
 ## 最新壁纸
 
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
+| 2026-11-30 | en-US | ![](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-11-30 | zh-CN | ![](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-11-30 | ja-JP | ![](https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-11-30 | de-DE | ![](https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-11-30 | fr-FR | ![](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-11-29 | en-US | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-11-29 | zh-CN | ![](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-11-29 | ja-JP | ![](https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-11-28 | en-US | ![](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-11-28 | zh-CN | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-11-28 | ja-JP | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-11-28 | de-DE | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_DE-DE0389158683_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SommaroyBridge_DE-DE0389158683_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-11-28 | fr-FR | ![](https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-11-27 | en-US | ![](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-11-27 | zh-CN | ![](https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-11-29 | de-DE | ![](https://www.bing.com/th?id=OHR.QuiraingSkye_DE-DE2362722760_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.QuiraingSkye_DE-DE2362722760_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-11-29 | fr-FR | ![](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
