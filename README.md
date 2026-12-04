@@ -4,26 +4,26 @@
 
 ## 今日壁纸
 
-[![Rooted in history](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![A lasting spot in the wild](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-**日期：** 2026-12-03
+**日期：** 2026-12-04
 **区域：** en-US
-**描述：** Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)
+**描述：** Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
 
 ## 最新壁纸
 
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
+| 2026-12-04 | en-US | ![](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-04 | zh-CN | ![](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-04 | ja-JP | ![](https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-04 | de-DE | ![](https://www.bing.com/th?id=OHR.SanibelMangroves_DE-DE2071542938_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SanibelMangroves_DE-DE2071542938_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-04 | fr-FR | ![](https://www.bing.com/th?id=OHR.SanibelMangroves_FR-FR5951256915_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SanibelMangroves_FR-FR5951256915_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-03 | en-US | ![](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-03 | zh-CN | ![](https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-03 | ja-JP | ![](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-02 | en-US | ![](https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-02 | zh-CN | ![](https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-02 | ja-JP | ![](https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-02 | de-DE | ![](https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-02 | fr-FR | ![](https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-01 | en-US | ![](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-01 | zh-CN | ![](https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-03 | de-DE | ![](https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-03 | fr-FR | ![](https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
