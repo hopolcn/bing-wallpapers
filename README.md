@@ -4,16 +4,19 @@
 
 ## 今日壁纸
 
-[![A lasting spot in the wild](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![Life along the water's edge](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-**日期：** 2026-12-04
+**日期：** 2026-12-05
 **区域：** en-US
-**描述：** Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
+**描述：** Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)
 
 ## 最新壁纸
 
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
+| 2026-12-05 | en-US | ![](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-05 | zh-CN | ![](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-05 | ja-JP | ![](https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-04 | en-US | ![](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-04 | zh-CN | ![](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-04 | ja-JP | ![](https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
@@ -21,9 +24,6 @@
 | 2026-12-04 | fr-FR | ![](https://www.bing.com/th?id=OHR.SanibelMangroves_FR-FR5951256915_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SanibelMangroves_FR-FR5951256915_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-03 | en-US | ![](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-03 | zh-CN | ![](https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-03 | ja-JP | ![](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-03 | de-DE | ![](https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-03 | fr-FR | ![](https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
