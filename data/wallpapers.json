@@ -1,5 +1,47 @@
 [
   {
+    "id": "en-US:2026-12-06:a8e17540045b1a91809741d55d514332",
+    "region": "en-US",
+    "date": "2026-12-06",
+    "title": "Storybook panorama",
+    "copyright": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=fishermans+bastion&form=hpcapt&filters=HpDate%3a%2220261206_0800%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Storybook%20panorama",
+    "createdAt": "2026-12-06T22:45:40.954Z",
+    "updatedAt": "2026-12-06T22:45:40.954Z"
+  },
+  {
+    "id": "zh-CN:2026-12-06:01575789d81108c903329822ab745f13",
+    "region": "zh-CN",
+    "date": "2026-12-06",
+    "title": "冬日的静谧雪境",
+    "copyright": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)",
+    "copyrightLink": "https://www.bing.com/search?q=%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94&form=hpcapt&mkt=zh-cn",
+    "imageUrl": "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=%E5%86%AC%E6%97%A5%E7%9A%84%E9%9D%99%E8%B0%A7%E9%9B%AA%E5%A2%83",
+    "createdAt": "2026-12-06T22:45:40.954Z",
+    "updatedAt": "2026-12-06T22:45:40.954Z"
+  },
+  {
+    "id": "ja-JP:2026-12-06:b20cc57f24821eb2fdda62f27970aa9d",
+    "region": "ja-JP",
+    "date": "2026-12-06",
+    "title": "バンフが誇る絶景",
+    "copyright": "モレーン湖、バンフ国立公園、カナダ (© sara_winter/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=%E3%83%A2%E3%83%AC%E3%83%BC%E3%83%B3%E6%B9%96+%E3%83%90%E3%83%B3%E3%83%95%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92&form=hpcapt&filters=HpDate%3a%2220261206_1500%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=%E3%83%90%E3%83%B3%E3%83%95%E3%81%8C%E8%AA%87%E3%82%8B%E7%B5%B6%E6%99%AF",
+    "createdAt": "2026-12-06T22:45:40.954Z",
+    "updatedAt": "2026-12-06T22:45:40.954Z"
+  },
+  {
     "id": "en-US:2026-12-05:b2c8b3d0909530961e54376ba42bc082",
     "region": "en-US",
     "date": "2026-12-05",
@@ -11,7 +53,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Life%20along%20the%20water's%20edge",
     "createdAt": "2026-12-05T22:41:11.437Z",
-    "updatedAt": "2026-12-05T22:41:11.437Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "zh-CN:2026-12-05:40fdc93d4c7b79727196ffd801781431",
@@ -25,7 +67,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%AB%A5%E8%AF%9D%E8%88%AC%E7%9A%84%E5%85%A8%E6%99%AF",
     "createdAt": "2026-12-05T22:41:11.437Z",
-    "updatedAt": "2026-12-05T22:41:11.438Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "ja-JP:2026-12-05:393cd3ca1422d535ea480676b789086d",
@@ -39,7 +81,35 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E3%81%8A%E3%81%A8%E3%81%8E%E8%A9%B1%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA%E7%B5%B6%E6%99%AF",
     "createdAt": "2026-12-05T22:41:11.438Z",
-    "updatedAt": "2026-12-05T22:41:11.438Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
+  },
+  {
+    "id": "de-DE:2026-12-05:a6cd33d86b6b6ebee67d76cd114a913f",
+    "region": "de-DE",
+    "date": "2026-12-05",
+    "title": "Ein Panorama wie aus dem Bilderbuch",
+    "copyright": "Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=Fischerbastei&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.BlueDanube_DE-DE4416388051_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.BlueDanube_DE-DE4416388051_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlueDanube_DE-DE4416388051_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Ein%20Panorama%20wie%20aus%20dem%20Bilderbuch",
+    "createdAt": "2026-12-06T22:45:40.954Z",
+    "updatedAt": "2026-12-06T22:45:40.954Z"
+  },
+  {
+    "id": "fr-FR:2026-12-05:0f4fae482e82235b05bf923ea479cfc3",
+    "region": "fr-FR",
+    "date": "2026-12-05",
+    "title": "Millénaire d’une nation",
+    "copyright": "Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=bastion+des+p%C3%AAcheurs&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Mill%C3%A9naire%20d%E2%80%99une%20nation",
+    "createdAt": "2026-12-06T22:45:40.954Z",
+    "updatedAt": "2026-12-06T22:45:40.954Z"
   },
   {
     "id": "en-US:2026-12-04:37d523e15998192b4a840dd81cb35423",
@@ -53,7 +123,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=A%20lasting%20spot%20in%20the%20wild",
     "createdAt": "2026-12-04T23:11:11.561Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "zh-CN:2026-12-04:614e9b182e33162740f09e8dd7b84233",
@@ -67,7 +137,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E6%B0%B4%E5%B2%B8%E8%BE%B9%E7%9A%84%E7%94%9F%E5%91%BD",
     "createdAt": "2026-12-04T23:11:11.561Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "ja-JP:2026-12-04:38e9768fd0ff51f350ebc43b770bb8b7",
@@ -81,7 +151,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SanibelMangroves_JA-JP9170961291_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E6%B0%B4%E8%BE%BA%E3%81%AB%E6%81%AF%E3%81%A5%E3%81%8F%E5%91%BD",
     "createdAt": "2026-12-04T23:11:11.561Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "de-DE:2026-12-04:814dbd56dbeaeb31736bf324c97078f9",
@@ -95,7 +165,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SanibelMangroves_DE-DE2071542938_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Leben%20am%20Wasser",
     "createdAt": "2026-12-04T23:11:11.561Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "fr-FR:2026-12-04:3ca1036e27e2046cac1e46abe41677fc",
@@ -109,7 +179,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SanibelMangroves_FR-FR5951256915_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Entre%20plage%20et%20mangrove",
     "createdAt": "2026-12-04T23:11:11.561Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "en-US:2026-12-03:124bbf1f32fca2f9cc8f5bf188f6885c",
@@ -123,7 +193,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Rooted%20in%20history",
     "createdAt": "2026-12-03T18:04:48.539Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "zh-CN:2026-12-03:fe0eab911d3fb715be427d5f0a9eb97e",
@@ -137,7 +207,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E8%AE%A9%E9%87%8E%E5%A4%96%E7%9A%84%E6%96%91%E7%82%B9%E8%BA%AB%E5%BD%B1%E9%95%BF%E5%AD%98",
     "createdAt": "2026-12-03T18:04:48.539Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "ja-JP:2026-12-03:957424cfdd2cba59cc2fd73b7575f511",
@@ -151,7 +221,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CheetahLove_JA-JP7837288221_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E9%87%8E%E7%94%9F%E3%81%A7%E7%94%9F%E3%81%8D%E7%B6%9A%E3%81%91%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB",
     "createdAt": "2026-12-03T18:04:48.539Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "de-DE:2026-12-03:80211b840569078bb4e2a5294cb9c570",
@@ -165,7 +235,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Schnell%20wie%20der%20Blitz",
     "createdAt": "2026-12-04T23:11:11.561Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "fr-FR:2026-12-03:eb736fe638d833a273a4483f0adc51b4",
@@ -179,7 +249,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Un%20sprinter%20naturel",
     "createdAt": "2026-12-04T23:11:11.561Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "en-US:2026-12-02:98f27335814f64925137f8cf4fee1728",
@@ -193,7 +263,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Dawn%20over%20Valletta",
     "createdAt": "2026-12-02T13:49:32.832Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "zh-CN:2026-12-02:a1295e499dbda315bd06186e01760191",
@@ -207,7 +277,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E6%89%8E%E6%A0%B9%E5%8E%86%E5%8F%B2",
     "createdAt": "2026-12-03T18:04:48.539Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "ja-JP:2026-12-02:e0f2f131252799e9934993d5a7a1e2f4",
@@ -221,7 +291,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_JA-JP7585568374_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E6%AD%B4%E5%8F%B2%E3%81%AB%E6%A0%B9%E3%82%92%E5%BC%B5%E3%82%8B%E6%9C%A8",
     "createdAt": "2026-12-03T18:04:48.539Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "de-DE:2026-12-02:625cb077e0de2fd4cbbedfb489fc3cc2",
@@ -235,7 +305,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=In%20der%20Geschichte%20verwurzelt",
     "createdAt": "2026-12-03T18:04:48.539Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "fr-FR:2026-12-02:b8976eae7c1d5128b35b0d0c73388b58",
@@ -249,7 +319,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Les%20racines%20de%20l%E2%80%99Histoire",
     "createdAt": "2026-12-03T18:04:48.539Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "en-US:2026-12-01:ff9ffaf25b65ffa33c627e42c256e408",
@@ -263,7 +333,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Home%20of%20the%20emperors",
     "createdAt": "2026-12-02T13:49:32.833Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "zh-CN:2026-12-01:c939fa5c4918debe18e81bb5ebbdf3e9",
@@ -277,7 +347,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%93%A6%E8%8E%B1%E5%A1%94%E7%9A%84%E9%BB%8E%E6%98%8E",
     "createdAt": "2026-12-02T13:49:32.833Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "ja-JP:2026-12-01:1bd9299bd114b93be3a5103eaa802289",
@@ -291,7 +361,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E6%9C%9D%E6%97%A5%E3%81%AB%E6%9F%93%E3%81%BE%E3%82%8B%E3%83%90%E3%83%AC%E3%83%83%E3%82%BF",
     "createdAt": "2026-12-02T13:49:32.833Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "de-DE:2026-12-01:fb942fddb1fd198ef13af24c836cf663",
@@ -305,7 +375,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Morgend%C3%A4mmerung%20%C3%BCber%20Valletta",
     "createdAt": "2026-12-02T13:49:32.833Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "fr-FR:2026-12-01:514ab4b02656062c5e8dcb7ddd2eeb45",
@@ -319,7 +389,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.ValettaSunrise_FR-FR3681826465_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=L'aube%20sur%20La%20Valette",
     "createdAt": "2026-12-02T13:49:32.833Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "en-US:2026-11-30:fa120d240a481d8e0821bf24cfc9b28b",
@@ -333,7 +403,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Skye's%20sliding%20landscape",
     "createdAt": "2026-12-01T06:45:18.783Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "zh-CN:2026-11-30:5bafbc3a2533fdecd8e867b42199f14c",
@@ -347,7 +417,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E5%B8%9D%E4%BC%81%E9%B9%85%E7%9A%84%E5%AE%B6%E5%9B%AD",
     "createdAt": "2026-12-01T06:45:18.784Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "ja-JP:2026-11-30:9c419b47cf44ee84f9bd31bf805c8ee6",
@@ -361,7 +431,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E6%B0%B7%E3%81%AE%E5%A4%A7%E5%9C%B0%E3%81%AB%E6%9A%AE%E3%82%89%E3%81%99%E7%9A%87%E5%B8%9D%E3%81%9F%E3%81%A1",
     "createdAt": "2026-12-01T06:45:18.784Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "de-DE:2026-11-30:007c1a02ff4cb6b293bd5d58adbce63b",
@@ -375,7 +445,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Kaiserliches%20Reich",
     "createdAt": "2026-12-01T06:45:18.784Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "fr-FR:2026-11-30:b2070ec294287996188510c73dd7afe0",
@@ -389,7 +459,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Le%20royaume%20des%20empereurs",
     "createdAt": "2026-12-01T06:45:18.784Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "en-US:2026-11-29:ba22046677ff5e2da30239284c8fcc0b",
@@ -403,7 +473,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Skimming%20the%20sea",
     "createdAt": "2026-11-29T22:39:08.391Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "zh-CN:2026-11-29:b27493de91b9e03cf8c5c27992f286ea",
@@ -417,7 +487,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E6%BB%91%E7%A7%BB%E4%B8%AD%E7%9A%84%E6%96%AF%E5%87%AF%E5%B2%9B",
     "createdAt": "2026-11-29T22:39:08.391Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "ja-JP:2026-11-29:d0363322b3d2c5d5a9b92eae00d594ee",
@@ -431,7 +501,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E4%BB%8A%E3%82%82%E5%8B%95%E3%81%8D%E7%B6%9A%E3%81%91%E3%82%8B%E5%A4%A7%E5%9C%B0",
     "createdAt": "2026-11-29T22:39:08.391Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "de-DE:2026-11-29:600333b71334d2efad913d60bda0fd5b",
@@ -445,7 +515,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.QuiraingSkye_DE-DE2362722760_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Landschaft%20in%20Bewegung",
     "createdAt": "2026-12-01T06:45:18.784Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "fr-FR:2026-11-29:6bfdbc62972958822ef226bdd7dedab3",
@@ -459,7 +529,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.QuiraingSkye_FR-FR9667514460_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=G%C3%A9ologie%20en%20mouvement",
     "createdAt": "2026-12-01T06:45:18.784Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "en-US:2026-11-28:2ea5ee6931e73050f44eca1ffe3fbfe6",
@@ -515,7 +585,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SommaroyBridge_DE-DE0389158683_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Br%C3%BCcken%20schlagen",
     "createdAt": "2026-11-29T22:39:08.391Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "fr-FR:2026-11-28:71175ffa330f16cdebfcbebe39be15f8",
@@ -529,7 +599,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SommaroyBridge_FR-FR5240113681_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Effleurant%20la%20mer",
     "createdAt": "2026-11-29T22:39:08.391Z",
-    "updatedAt": "2026-12-05T22:41:11.443Z"
+    "updatedAt": "2026-12-06T22:45:40.959Z"
   },
   {
     "id": "en-US:2026-11-27:c2ad97da857ed5867524b50ab6071f8e",
