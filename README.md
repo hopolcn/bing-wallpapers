@@ -4,26 +4,26 @@
 
 ## 今日壁纸
 
-[![Storybook panorama](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![A day of infamy](https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-**日期：** 2026-12-06
+**日期：** 2026-12-07
 **区域：** en-US
-**描述：** Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
+**描述：** American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
 
 ## 最新壁纸
 
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
+| 2026-12-07 | en-US | ![](https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-07 | zh-CN | ![](https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-07 | ja-JP | ![](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-07 | de-DE | ![](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-07 | fr-FR | ![](https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-06 | en-US | ![](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-06 | zh-CN | ![](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-06 | ja-JP | ![](https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BNPsunrise_JA-JP1250916799_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-05 | en-US | ![](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-05 | zh-CN | ![](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-05 | ja-JP | ![](https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlueDanube_JA-JP8580928336_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-05 | de-DE | ![](https://www.bing.com/th?id=OHR.BlueDanube_DE-DE4416388051_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlueDanube_DE-DE4416388051_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-05 | fr-FR | ![](https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-04 | en-US | ![](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-04 | zh-CN | ![](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-06 | de-DE | ![](https://www.bing.com/th?id=OHR.BNPsunrise_DE-DE5003533892_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BNPsunrise_DE-DE5003533892_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-06 | fr-FR | ![](https://www.bing.com/th?id=OHR.BNPsunrise_FR-FR6648118172_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BNPsunrise_FR-FR6648118172_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
