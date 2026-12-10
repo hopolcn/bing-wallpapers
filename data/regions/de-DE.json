@@ -1,5 +1,19 @@
 [
   {
+    "id": "de-DE:2026-12-09:c1da6b4179e21c2b1eb7e0b13b8691ab",
+    "region": "de-DE",
+    "date": "2026-12-09",
+    "title": "Ein Hauch von Wildnis",
+    "copyright": "Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)",
+    "copyrightLink": "https://www.bing.com/search?q=Damhirsch&form=hpcapt&filters=HpDate%3a%2220261209_2300%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Ein%20Hauch%20von%20Wildnis",
+    "createdAt": "2026-12-10T06:13:52.285Z",
+    "updatedAt": "2026-12-10T06:13:52.285Z"
+  },
+  {
     "id": "de-DE:2026-12-08:3ad1a48f3c1520fb41a8ee1d31690557",
     "region": "de-DE",
     "date": "2026-12-08",
@@ -11,7 +25,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Im%20Glanz%20der%20Geschichte",
     "createdAt": "2026-12-09T01:49:27.793Z",
-    "updatedAt": "2026-12-09T01:49:27.793Z"
+    "updatedAt": "2026-12-10T06:13:52.290Z"
   },
   {
     "id": "de-DE:2026-12-07:013f612bbdb200c544bec3ff57bc37d8",
@@ -25,7 +39,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Tanz%20der%20Nordlichter",
     "createdAt": "2026-12-08T04:58:55.396Z",
-    "updatedAt": "2026-12-09T01:49:27.797Z"
+    "updatedAt": "2026-12-10T06:13:52.290Z"
   },
   {
     "id": "de-DE:2026-12-06:8802a18120292ccd18a3e73e9ade5152",
@@ -39,7 +53,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.BNPsunrise_DE-DE5003533892_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Strahlende%20Sch%C3%B6nheit",
     "createdAt": "2026-12-08T04:58:55.396Z",
-    "updatedAt": "2026-12-09T01:49:27.797Z"
+    "updatedAt": "2026-12-10T06:13:52.290Z"
   },
   {
     "id": "de-DE:2026-12-05:a6cd33d86b6b6ebee67d76cd114a913f",
@@ -53,7 +67,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlueDanube_DE-DE4416388051_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Ein%20Panorama%20wie%20aus%20dem%20Bilderbuch",
     "createdAt": "2026-12-06T22:45:40.954Z",
-    "updatedAt": "2026-12-09T01:49:27.797Z"
+    "updatedAt": "2026-12-10T06:13:52.290Z"
   },
   {
     "id": "de-DE:2026-12-04:814dbd56dbeaeb31736bf324c97078f9",
@@ -67,7 +81,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SanibelMangroves_DE-DE2071542938_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Leben%20am%20Wasser",
     "createdAt": "2026-12-04T23:11:11.561Z",
-    "updatedAt": "2026-12-09T01:49:27.797Z"
+    "updatedAt": "2026-12-10T06:13:52.290Z"
   },
   {
     "id": "de-DE:2026-12-03:80211b840569078bb4e2a5294cb9c570",
@@ -81,7 +95,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CheetahLove_DE-DE0745931439_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Schnell%20wie%20der%20Blitz",
     "createdAt": "2026-12-04T23:11:11.561Z",
-    "updatedAt": "2026-12-09T01:49:27.797Z"
+    "updatedAt": "2026-12-10T06:13:52.290Z"
   },
   {
     "id": "de-DE:2026-12-02:625cb077e0de2fd4cbbedfb489fc3cc2",
@@ -95,7 +109,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FicasBenghalensis_DE-DE0055546952_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=In%20der%20Geschichte%20verwurzelt",
     "createdAt": "2026-12-03T18:04:48.539Z",
-    "updatedAt": "2026-12-09T01:49:27.797Z"
+    "updatedAt": "2026-12-10T06:13:52.290Z"
   },
   {
     "id": "de-DE:2026-12-01:fb942fddb1fd198ef13af24c836cf663",
