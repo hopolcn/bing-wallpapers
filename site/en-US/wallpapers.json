@@ -1,5 +1,33 @@
 [
   {
+    "id": "en-US:2026-12-11:6088c0b86a9dcd00b4a090e60309153a",
+    "region": "en-US",
+    "date": "2026-12-11",
+    "title": "Celebrating nature's giants",
+    "copyright": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0800%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Celebrating%20nature's%20giants",
+    "createdAt": "2026-12-11T08:01:43.835Z",
+    "updatedAt": "2026-12-11T08:01:43.835Z"
+  },
+  {
+    "id": "en-US:2026-12-10:6af2a03262a5c6d71f8da8c91ae48c09",
+    "region": "en-US",
+    "date": "2026-12-10",
+    "title": "Breath of the wild",
+    "copyright": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
+    "copyrightLink": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261210_0800%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Breath%20of%20the%20wild",
+    "createdAt": "2026-12-11T08:01:43.835Z",
+    "updatedAt": "2026-12-11T08:01:43.835Z"
+  },
+  {
     "id": "en-US:2026-12-09:9f9582ed8dea5889ef624dd0a8634c34",
     "region": "en-US",
     "date": "2026-12-09",
@@ -11,7 +39,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=The%20golden%20glow%20of%20history",
     "createdAt": "2026-12-10T06:13:52.284Z",
-    "updatedAt": "2026-12-10T06:13:52.284Z"
+    "updatedAt": "2026-12-11T08:01:43.841Z"
   },
   {
     "id": "en-US:2026-12-08:04f5c5ae06ebe346340ee36b1e514d24",
@@ -25,7 +53,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Dance%20of%20the%20Northern%20Lights",
     "createdAt": "2026-12-09T01:49:27.792Z",
-    "updatedAt": "2026-12-10T06:13:52.290Z"
+    "updatedAt": "2026-12-11T08:01:43.841Z"
   },
   {
     "id": "en-US:2026-12-07:a852ced294e50f733f16d52b83f17868",
@@ -39,7 +67,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=A%20day%20of%20infamy",
     "createdAt": "2026-12-08T04:58:55.396Z",
-    "updatedAt": "2026-12-10T06:13:52.290Z"
+    "updatedAt": "2026-12-11T08:01:43.841Z"
   },
   {
     "id": "en-US:2026-12-06:a8e17540045b1a91809741d55d514332",
@@ -53,7 +81,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Storybook%20panorama",
     "createdAt": "2026-12-06T22:45:40.954Z",
-    "updatedAt": "2026-12-10T06:13:52.290Z"
+    "updatedAt": "2026-12-11T08:01:43.841Z"
   },
   {
     "id": "en-US:2026-12-05:b2c8b3d0909530961e54376ba42bc082",
@@ -67,7 +95,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Life%20along%20the%20water's%20edge",
     "createdAt": "2026-12-05T22:41:11.437Z",
-    "updatedAt": "2026-12-10T06:13:52.290Z"
+    "updatedAt": "2026-12-11T08:01:43.841Z"
   },
   {
     "id": "en-US:2026-12-04:37d523e15998192b4a840dd81cb35423",
@@ -81,7 +109,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=A%20lasting%20spot%20in%20the%20wild",
     "createdAt": "2026-12-04T23:11:11.561Z",
-    "updatedAt": "2026-12-10T06:13:52.290Z"
+    "updatedAt": "2026-12-11T08:01:43.841Z"
   },
   {
     "id": "en-US:2026-12-03:124bbf1f32fca2f9cc8f5bf188f6885c",
