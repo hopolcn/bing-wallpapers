@@ -4,26 +4,26 @@
 
 ## 今日壁纸
 
-[![Celebrating nature's giants](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![Hailing a holiday favorite](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-**日期：** 2026-12-11
+**日期：** 2026-12-12
 **区域：** en-US
-**描述：** Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)
+**描述：** Poinsettia plant (© egiadone/Getty Images)
 
 ## 最新壁纸
 
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
+| 2026-12-12 | en-US | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-11 | en-US | ![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-11 | zh-CN | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-11 | ja-JP | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-11 | de-DE | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-11 | fr-FR | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-10 | en-US | ![](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-10 | zh-CN | ![](https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-10 | ja-JP | ![](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-10 | de-DE | ![](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-10 | fr-FR | ![](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-09 | en-US | ![](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-09 | zh-CN | ![](https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-09 | ja-JP | ![](https://www.bing.com/th?id=OHR.CheshireDeer_JA-JP8082534450_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheshireDeer_JA-JP8082534450_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-09 | de-DE | ![](https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
