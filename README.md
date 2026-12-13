@@ -15,15 +15,15 @@
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
 | 2026-12-12 | en-US | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-12 | zh-CN | ![](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-12 | ja-JP | ![](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-12 | de-DE | ![](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-12 | fr-FR | ![](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-11 | en-US | ![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-11 | zh-CN | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-11 | ja-JP | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-11 | de-DE | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-11 | fr-FR | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-10 | en-US | ![](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-10 | zh-CN | ![](https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-10 | ja-JP | ![](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-10 | de-DE | ![](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
