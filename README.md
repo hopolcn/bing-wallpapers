@@ -4,26 +4,26 @@
 
 ## 今日壁纸
 
-[![Hailing a holiday favorite](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![Small but sturdy](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-**日期：** 2026-12-12
+**日期：** 2026-12-13
 **区域：** en-US
-**描述：** Poinsettia plant (© egiadone/Getty Images)
+**描述：** Icelandic horses at sunset (© Jude Limage/Getty Images)
 
 ## 最新壁纸
 
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
+| 2026-12-13 | en-US | ![](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-13 | zh-CN | ![](https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-13 | ja-JP | ![](https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-13 | de-DE | ![](https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-13 | fr-FR | ![](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-12 | en-US | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-12 | zh-CN | ![](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-12 | ja-JP | ![](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-12 | de-DE | ![](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-12 | fr-FR | ![](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-11 | en-US | ![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-11 | zh-CN | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-11 | ja-JP | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-11 | de-DE | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-11 | fr-FR | ![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
