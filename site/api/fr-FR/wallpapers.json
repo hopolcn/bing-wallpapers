@@ -1,5 +1,19 @@
 [
   {
+    "id": "fr-FR:2026-12-14:d375cedbd02fad21c1a4dbca4b3644ac",
+    "region": "fr-FR",
+    "date": "2026-12-14",
+    "title": "La Forêt-Noire s'illumine",
+    "copyright": "Marché de Noël dans les gorges de Ravenna, Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=Gorges+de+Ravenna+March%C3%A9+de+No%C3%ABl&form=hpcapt&filters=HpDate%3a%2220261214_2300%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=La%20For%C3%AAt-Noire%20s'illumine",
+    "createdAt": "2026-12-15T12:36:55.319Z",
+    "updatedAt": "2026-12-15T12:36:55.319Z"
+  },
+  {
     "id": "fr-FR:2026-12-13:26bbcdc3fffb23a3bbf79fdf5099d9d9",
     "region": "fr-FR",
     "date": "2026-12-13",
@@ -11,7 +25,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Avis%20aux%20ornithologues%20!",
     "createdAt": "2026-12-14T06:22:07.398Z",
-    "updatedAt": "2026-12-14T06:22:07.398Z"
+    "updatedAt": "2026-12-15T12:36:55.323Z"
   },
   {
     "id": "fr-FR:2026-12-12:f771bb00799739c3585ecef085eb9a9d",
@@ -25,7 +39,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Petit%20mais%20robuste",
     "createdAt": "2026-12-13T06:22:53.776Z",
-    "updatedAt": "2026-12-14T06:22:07.403Z"
+    "updatedAt": "2026-12-15T12:36:55.323Z"
   },
   {
     "id": "fr-FR:2026-12-11:4a43cc05b228452f4b873605e7c048a5",
@@ -39,7 +53,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=L%E2%80%99incontournable%20des%20f%C3%AAtes%20de%20fin%20d'ann%C3%A9e",
     "createdAt": "2026-12-12T08:10:44.593Z",
-    "updatedAt": "2026-12-14T06:22:07.403Z"
+    "updatedAt": "2026-12-15T12:36:55.323Z"
   },
   {
     "id": "fr-FR:2026-12-10:df0277acf7a21bc1e440a3762019bd93",
@@ -53,7 +67,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=C%C3%A9l%C3%A9bration%20des%20g%C3%A9ants",
     "createdAt": "2026-12-11T08:01:43.836Z",
-    "updatedAt": "2026-12-14T06:22:07.403Z"
+    "updatedAt": "2026-12-15T12:36:55.323Z"
   },
   {
     "id": "fr-FR:2026-12-09:1994bc68523866691cbf69f687869d27",
@@ -67,7 +81,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CheshireDeer_FR-FR4942487795_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Instant%20pour%20souffler",
     "createdAt": "2026-12-10T06:13:52.285Z",
-    "updatedAt": "2026-12-14T06:22:07.403Z"
+    "updatedAt": "2026-12-15T12:36:55.323Z"
   },
   {
     "id": "fr-FR:2026-12-08:541e17015be782c7fc7e71367ff725b2",
@@ -81,7 +95,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.TempleApollo_FR-FR8010902694_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%C3%89clat%20dor%C3%A9%20de%20l%E2%80%99Histoire",
     "createdAt": "2026-12-09T01:49:27.793Z",
-    "updatedAt": "2026-12-14T06:22:07.403Z"
+    "updatedAt": "2026-12-15T12:36:55.323Z"
   },
   {
     "id": "fr-FR:2026-12-07:2e878bcd47e144d289a3fd70de497b55",
@@ -95,7 +109,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Danse%20des%20aurores%20bor%C3%A9ales",
     "createdAt": "2026-12-08T04:58:55.396Z",
-    "updatedAt": "2026-12-14T06:22:07.403Z"
+    "updatedAt": "2026-12-15T12:36:55.323Z"
   },
   {
     "id": "fr-FR:2026-12-06:c91d4c54c60357a652df8c02b299d564",
