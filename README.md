@@ -4,26 +4,26 @@
 
 ## 今日壁纸
 
-[![Aglow in the Black Forest](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![Snow and alpenglow](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-**日期：** 2026-12-15
+**日期：** 2026-12-16
 **区域：** en-US
-**描述：** Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)
+**描述：** Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
 
 ## 最新壁纸
 
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
+| 2026-12-16 | en-US | ![](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-16 | zh-CN | ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-16 | ja-JP | ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-16 | de-DE | ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-16 | fr-FR | ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-15 | en-US | ![](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-15 | zh-CN | ![](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-15 | ja-JP | ![](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-15 | de-DE | ![](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-15 | fr-FR | ![](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-14 | en-US | ![](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-14 | zh-CN | ![](https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-14 | ja-JP | ![](https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-14 | de-DE | ![](https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-14 | fr-FR | ![](https://www.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
