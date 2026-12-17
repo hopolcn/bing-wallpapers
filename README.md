@@ -4,16 +4,19 @@
 
 ## 今日壁纸
 
-[![Snow and alpenglow](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![Taking the scenic route](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-**日期：** 2026-12-16
+**日期：** 2026-12-17
 **区域：** en-US
-**描述：** Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
+**描述：** First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)
 
 ## 最新壁纸
 
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
+| 2026-12-17 | en-US | ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-17 | zh-CN | ![](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-17 | ja-JP | ![](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-16 | en-US | ![](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-16 | zh-CN | ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-16 | ja-JP | ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
@@ -21,9 +24,6 @@
 | 2026-12-16 | fr-FR | ![](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-15 | en-US | ![](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-15 | zh-CN | ![](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-15 | ja-JP | ![](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-15 | de-DE | ![](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-15 | fr-FR | ![](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
