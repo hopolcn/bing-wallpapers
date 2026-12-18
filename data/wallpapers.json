@@ -1,5 +1,47 @@
 [
   {
+    "id": "en-US:2026-12-18:c68e15311338ac7b0d1499b49949a696",
+    "region": "en-US",
+    "date": "2026-12-18",
+    "title": "The glow of inspiration",
+    "copyright": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=The%20glow%20of%20inspiration",
+    "createdAt": "2026-12-18T20:29:06.181Z",
+    "updatedAt": "2026-12-18T20:29:06.181Z"
+  },
+  {
+    "id": "zh-CN:2026-12-18:0b115d5cf7af13a724ac7610c7f15c9d",
+    "region": "zh-CN",
+    "date": "2026-12-18",
+    "title": "黑白相映的冬天",
+    "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
+    "copyrightLink": "https://www.bing.com/search?q=%E5%A4%A7%E7%86%8A%E7%8C%AB&form=hpcapt&mkt=zh-cn",
+    "imageUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=%E9%BB%91%E7%99%BD%E7%9B%B8%E6%98%A0%E7%9A%84%E5%86%AC%E5%A4%A9",
+    "createdAt": "2026-12-18T20:29:06.181Z",
+    "updatedAt": "2026-12-18T20:29:06.181Z"
+  },
+  {
+    "id": "ja-JP:2026-12-18:7a12de2550f6267ce25620e0171cb2c1",
+    "region": "ja-JP",
+    "date": "2026-12-18",
+    "title": "白と黒の冬景色",
+    "copyright": "木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden)",
+    "copyrightLink": "https://www.bing.com/search?q=%E3%83%91%E3%83%B3%E3%83%80&form=hpcapt&filters=HpDate%3a%2220261218_1500%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=%E7%99%BD%E3%81%A8%E9%BB%92%E3%81%AE%E5%86%AC%E6%99%AF%E8%89%B2",
+    "createdAt": "2026-12-18T20:29:06.181Z",
+    "updatedAt": "2026-12-18T20:29:06.181Z"
+  },
+  {
     "id": "en-US:2026-12-17:1eeed3a5cb0fdb0e9b1736ce74970bd3",
     "region": "en-US",
     "date": "2026-12-17",
@@ -11,7 +53,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Taking%20the%20scenic%20route",
     "createdAt": "2026-12-17T20:31:36.796Z",
-    "updatedAt": "2026-12-17T20:31:36.796Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "zh-CN:2026-12-17:7b485e5e58425416e8b9985a9eebc0e4",
@@ -25,7 +67,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%81%B5%E6%84%9F%E9%97%AA%E8%80%80%E7%9A%84%E5%85%89%E8%8A%92",
     "createdAt": "2026-12-17T20:31:36.796Z",
-    "updatedAt": "2026-12-17T20:31:36.796Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "ja-JP:2026-12-17:e419625782b1f6e099010ed6f1acb332",
@@ -39,7 +81,35 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E8%A9%A9%E4%BA%BA%E3%82%92%E9%AD%85%E4%BA%86%E3%81%97%E3%81%9F%E6%B8%AF%E7%94%BA",
     "createdAt": "2026-12-17T20:31:36.796Z",
-    "updatedAt": "2026-12-17T20:31:36.796Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
+  },
+  {
+    "id": "de-DE:2026-12-17:f80ab1463a64758a951ea8bb821d2889",
+    "region": "de-DE",
+    "date": "2026-12-17",
+    "title": "Glänzende Inspiration",
+    "copyright": "Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=Porto+Venere%2c+La+Spezia%2c+Italien&form=hpcapt&filters=HpDate%3a%2220261217_2300%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Gl%C3%A4nzende%20Inspiration",
+    "createdAt": "2026-12-18T20:29:06.181Z",
+    "updatedAt": "2026-12-18T20:29:06.181Z"
+  },
+  {
+    "id": "fr-FR:2026-12-17:ed0436d9fc6a18d8f81e7e985d9829af",
+    "region": "fr-FR",
+    "date": "2026-12-17",
+    "title": "Lueur d'inspiration",
+    "copyright": "Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italie&form=hpcapt&filters=HpDate%3a%2220261217_2300%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Lueur%20d'inspiration",
+    "createdAt": "2026-12-18T20:29:06.181Z",
+    "updatedAt": "2026-12-18T20:29:06.181Z"
   },
   {
     "id": "en-US:2026-12-16:8c1499a6d8092a3624aad466b04de3f7",
@@ -53,7 +123,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Snow%20and%20alpenglow",
     "createdAt": "2026-12-16T23:00:53.366Z",
-    "updatedAt": "2026-12-17T20:31:36.803Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "zh-CN:2026-12-16:2aaa06eb96c2c12023da52b84be9588e",
@@ -67,7 +137,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E6%B2%BF%E9%80%94%E7%9A%86%E6%98%AF%E9%A3%8E%E6%99%AF",
     "createdAt": "2026-12-16T23:00:53.366Z",
-    "updatedAt": "2026-12-17T20:31:36.803Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "ja-JP:2026-12-16:f1f5aeafa91acb891b1ef3bab0a5ef33",
@@ -81,7 +151,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%B5%B6%E6%99%AF%E3%82%92%E6%A5%BD%E3%81%97%E3%82%80%E5%88%97%E8%BB%8A%E3%81%AE%E6%97%85",
     "createdAt": "2026-12-16T23:00:53.366Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "de-DE:2026-12-16:c988f7298e27c78ca2735768ea76b523",
@@ -95,7 +165,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Eine%20malerische%20Strecke",
     "createdAt": "2026-12-16T23:00:53.366Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "fr-FR:2026-12-16:4ac46b3971b898a8f6937e8d8be24b9d",
@@ -109,7 +179,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Emprunter%20l%E2%80%99itin%C3%A9raire%20panoramique",
     "createdAt": "2026-12-16T23:00:53.366Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "en-US:2026-12-15:5c296b63a858ccacadfd0fa3beb64e6d",
@@ -123,7 +193,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Aglow%20in%20the%20Black%20Forest",
     "createdAt": "2026-12-15T12:36:55.319Z",
-    "updatedAt": "2026-12-17T20:31:36.803Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "zh-CN:2026-12-15:9823623037cf7cb3e880adcd22a761f8",
@@ -137,7 +207,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%99%BD%E9%9B%AA%E4%B8%8E%E5%B1%B1%E8%BE%89",
     "createdAt": "2026-12-16T07:41:08.234Z",
-    "updatedAt": "2026-12-17T20:31:36.803Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "ja-JP:2026-12-15:17b0bc04a50fac9a6fe12372e6709b7c",
@@ -151,7 +221,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E9%9B%AA%E5%B1%B1%E3%82%92%E6%9F%93%E3%82%81%E3%82%8B%E6%9C%9D%E3%81%AE%E5%85%89",
     "createdAt": "2026-12-16T07:41:08.234Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "de-DE:2026-12-15:e0d2a394b6f4952c72d0c333657a3de4",
@@ -165,7 +235,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Schnee%20und%20Alpengl%C3%BChen",
     "createdAt": "2026-12-16T07:41:08.234Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "fr-FR:2026-12-15:5fad49c13d45d12d88f18481e05ec31d",
@@ -179,7 +249,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Neige%20et%20lueur%20alpine",
     "createdAt": "2026-12-16T07:41:08.235Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "en-US:2026-12-14:7fa2592002d8528d699610d6d08591c5",
@@ -193,7 +263,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Birdwatchers%20assemble!",
     "createdAt": "2026-12-15T12:36:55.319Z",
-    "updatedAt": "2026-12-17T20:31:36.803Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "zh-CN:2026-12-14:548c00d4debf61fe2c84fddb4be0fdfa",
@@ -207,7 +277,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E9%BB%91%E6%A3%AE%E6%9E%97%E4%B8%AD%E7%9A%84%E7%92%80%E7%92%A8%E7%81%AF%E7%81%AB",
     "createdAt": "2026-12-15T12:36:55.319Z",
-    "updatedAt": "2026-12-17T20:31:36.803Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "ja-JP:2026-12-14:1a4292d7a4622b87262b39a03197736c",
@@ -221,7 +291,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E5%85%89%E3%81%AB%E5%8C%85%E3%81%BE%E3%82%8C%E3%82%8B%E9%BB%92%E3%81%84%E6%A3%AE",
     "createdAt": "2026-12-15T12:36:55.319Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "de-DE:2026-12-14:074b4cd92ac8cf1b86025c72a0bb0454",
@@ -235,7 +305,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Leuchten%20im%20Schwarzwald",
     "createdAt": "2026-12-15T12:36:55.319Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "fr-FR:2026-12-14:d375cedbd02fad21c1a4dbca4b3644ac",
@@ -249,7 +319,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=La%20For%C3%AAt-Noire%20s'illumine",
     "createdAt": "2026-12-15T12:36:55.319Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "en-US:2026-12-13:689b4912f9b69fa815e978201fe4ab49",
@@ -263,7 +333,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Small%20but%20sturdy",
     "createdAt": "2026-12-14T06:22:07.398Z",
-    "updatedAt": "2026-12-17T20:31:36.803Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "zh-CN:2026-12-13:800cc94c5c10b6adb77b207dfb3859df",
@@ -277,7 +347,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E8%A7%82%E9%B8%9F%E7%88%B1%E5%A5%BD%E8%80%85%EF%BC%8C%E9%9B%86%E5%90%88%EF%BC%81",
     "createdAt": "2026-12-14T06:22:07.398Z",
-    "updatedAt": "2026-12-17T20:31:36.803Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "ja-JP:2026-12-13:f1e75b23b0125e8128c1eda8c6c55f75",
@@ -291,7 +361,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E5%86%AC%E3%81%AE%E9%87%8E%E9%B3%A5%E3%82%92%E6%8E%A2%E3%81%97%E3%81%A6",
     "createdAt": "2026-12-14T06:22:07.398Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "de-DE:2026-12-13:8bf9a0614cb1ea6cf1c1016d611b06bc",
@@ -305,7 +375,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Gefiederter%20Besuch",
     "createdAt": "2026-12-14T06:22:07.398Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "fr-FR:2026-12-13:26bbcdc3fffb23a3bbf79fdf5099d9d9",
@@ -319,7 +389,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Avis%20aux%20ornithologues%20!",
     "createdAt": "2026-12-14T06:22:07.398Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "en-US:2026-12-12:9d5aceeb4bff2b7e76cb3eef6a7b6492",
@@ -333,7 +403,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Hailing%20a%20holiday%20favorite",
     "createdAt": "2026-12-12T08:10:44.592Z",
-    "updatedAt": "2026-12-17T20:31:36.803Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "zh-CN:2026-12-12:c611e2b4777b1b5fe9907eff82a1b09a",
@@ -347,7 +417,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E8%BA%AB%E5%BD%A2%E8%99%BD%E5%B0%8F%EF%BC%8C%E5%BC%BA%E5%81%A5%E5%9D%9A%E9%9F%A7",
     "createdAt": "2026-12-13T06:22:53.776Z",
-    "updatedAt": "2026-12-17T20:31:36.803Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "ja-JP:2026-12-12:84d821a42b01a7315ddfdbe651323e75",
@@ -361,7 +431,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E5%B0%8F%E3%81%95%E3%81%8F%E3%81%A6%E3%82%82%E3%81%9F%E3%81%8F%E3%81%BE%E3%81%97%E3%81%84",
     "createdAt": "2026-12-13T06:22:53.776Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "de-DE:2026-12-12:b8a67fb623a1ec7d612017b3402c8b48",
@@ -375,7 +445,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Klein%2C%20aber%20oho!",
     "createdAt": "2026-12-13T06:22:53.776Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "fr-FR:2026-12-12:f771bb00799739c3585ecef085eb9a9d",
@@ -389,7 +459,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Petit%20mais%20robuste",
     "createdAt": "2026-12-13T06:22:53.776Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "en-US:2026-12-11:6088c0b86a9dcd00b4a090e60309153a",
@@ -403,7 +473,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Celebrating%20nature's%20giants",
     "createdAt": "2026-12-11T08:01:43.835Z",
-    "updatedAt": "2026-12-17T20:31:36.803Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "zh-CN:2026-12-11:37975657c8ab1d148be00a3f8c430775",
@@ -417,7 +487,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%A4%BC%E8%B5%9E%E8%8A%82%E6%97%A5%E5%AE%A0%E5%84%BF",
     "createdAt": "2026-12-12T08:10:44.593Z",
-    "updatedAt": "2026-12-17T20:31:36.803Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "ja-JP:2026-12-11:a8aa495dbcf95b73c344261192d8a3fd",
@@ -431,7 +501,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AE%E4%BA%BA%E6%B0%97%E8%80%85",
     "createdAt": "2026-12-12T08:10:44.593Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "de-DE:2026-12-11:c400d7a358a7ad2f8d25db4476290de3",
@@ -445,7 +515,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Klassiker%20der%20Weihnachtszeit",
     "createdAt": "2026-12-12T08:10:44.593Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "fr-FR:2026-12-11:4a43cc05b228452f4b873605e7c048a5",
@@ -459,7 +529,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=L%E2%80%99incontournable%20des%20f%C3%AAtes%20de%20fin%20d'ann%C3%A9e",
     "createdAt": "2026-12-12T08:10:44.593Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "en-US:2026-12-10:6af2a03262a5c6d71f8da8c91ae48c09",
@@ -515,7 +585,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Giganten%20der%20Natur",
     "createdAt": "2026-12-11T08:01:43.836Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "fr-FR:2026-12-10:df0277acf7a21bc1e440a3762019bd93",
@@ -529,7 +599,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=C%C3%A9l%C3%A9bration%20des%20g%C3%A9ants",
     "createdAt": "2026-12-11T08:01:43.836Z",
-    "updatedAt": "2026-12-17T20:31:36.804Z"
+    "updatedAt": "2026-12-18T20:29:06.186Z"
   },
   {
     "id": "en-US:2026-12-09:9f9582ed8dea5889ef624dd0a8634c34",
