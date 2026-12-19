@@ -1,5 +1,19 @@
 [
   {
+    "id": "zh-CN:2026-12-19:dd12eb113fc1bffe604811614e7bb867",
+    "region": "zh-CN",
+    "date": "2026-12-19",
+    "title": "温暖极夜",
+    "copyright": "哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)",
+    "copyrightLink": "https://www.bing.com/search?q=%E6%8C%AA%E5%A8%81%E5%93%88%E5%A7%86%E8%AF%BA%E4%BC%8A&form=hpcapt&mkt=zh-cn",
+    "imageUrl": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=%E6%B8%A9%E6%9A%96%E6%9E%81%E5%A4%9C",
+    "createdAt": "2026-12-19T19:47:26.852Z",
+    "updatedAt": "2026-12-19T19:47:26.852Z"
+  },
+  {
     "id": "zh-CN:2026-12-18:0b115d5cf7af13a724ac7610c7f15c9d",
     "region": "zh-CN",
     "date": "2026-12-18",
@@ -11,7 +25,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E9%BB%91%E7%99%BD%E7%9B%B8%E6%98%A0%E7%9A%84%E5%86%AC%E5%A4%A9",
     "createdAt": "2026-12-18T20:29:06.181Z",
-    "updatedAt": "2026-12-18T20:29:06.181Z"
+    "updatedAt": "2026-12-19T19:47:26.857Z"
   },
   {
     "id": "zh-CN:2026-12-17:7b485e5e58425416e8b9985a9eebc0e4",
@@ -25,7 +39,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%81%B5%E6%84%9F%E9%97%AA%E8%80%80%E7%9A%84%E5%85%89%E8%8A%92",
     "createdAt": "2026-12-17T20:31:36.796Z",
-    "updatedAt": "2026-12-18T20:29:06.186Z"
+    "updatedAt": "2026-12-19T19:47:26.857Z"
   },
   {
     "id": "zh-CN:2026-12-16:2aaa06eb96c2c12023da52b84be9588e",
@@ -39,7 +53,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E6%B2%BF%E9%80%94%E7%9A%86%E6%98%AF%E9%A3%8E%E6%99%AF",
     "createdAt": "2026-12-16T23:00:53.366Z",
-    "updatedAt": "2026-12-18T20:29:06.186Z"
+    "updatedAt": "2026-12-19T19:47:26.857Z"
   },
   {
     "id": "zh-CN:2026-12-15:9823623037cf7cb3e880adcd22a761f8",
@@ -53,7 +67,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%99%BD%E9%9B%AA%E4%B8%8E%E5%B1%B1%E8%BE%89",
     "createdAt": "2026-12-16T07:41:08.234Z",
-    "updatedAt": "2026-12-18T20:29:06.186Z"
+    "updatedAt": "2026-12-19T19:47:26.857Z"
   },
   {
     "id": "zh-CN:2026-12-14:548c00d4debf61fe2c84fddb4be0fdfa",
@@ -67,7 +81,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E9%BB%91%E6%A3%AE%E6%9E%97%E4%B8%AD%E7%9A%84%E7%92%80%E7%92%A8%E7%81%AF%E7%81%AB",
     "createdAt": "2026-12-15T12:36:55.319Z",
-    "updatedAt": "2026-12-18T20:29:06.186Z"
+    "updatedAt": "2026-12-19T19:47:26.857Z"
   },
   {
     "id": "zh-CN:2026-12-13:800cc94c5c10b6adb77b207dfb3859df",
@@ -81,7 +95,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E8%A7%82%E9%B8%9F%E7%88%B1%E5%A5%BD%E8%80%85%EF%BC%8C%E9%9B%86%E5%90%88%EF%BC%81",
     "createdAt": "2026-12-14T06:22:07.398Z",
-    "updatedAt": "2026-12-18T20:29:06.186Z"
+    "updatedAt": "2026-12-19T19:47:26.857Z"
   },
   {
     "id": "zh-CN:2026-12-12:c611e2b4777b1b5fe9907eff82a1b09a",
@@ -95,7 +109,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E8%BA%AB%E5%BD%A2%E8%99%BD%E5%B0%8F%EF%BC%8C%E5%BC%BA%E5%81%A5%E5%9D%9A%E9%9F%A7",
     "createdAt": "2026-12-13T06:22:53.776Z",
-    "updatedAt": "2026-12-18T20:29:06.186Z"
+    "updatedAt": "2026-12-19T19:47:26.857Z"
   },
   {
     "id": "zh-CN:2026-12-11:37975657c8ab1d148be00a3f8c430775",
