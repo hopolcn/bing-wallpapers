@@ -4,26 +4,26 @@
 
 ## 今日壁纸
 
-[![A nub of holiday magic](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![Wrapped in lights](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-**日期：** 2026-12-22
+**日期：** 2026-12-23
 **区域：** en-US
-**描述：** Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)
+**描述：** The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)
 
 ## 最新壁纸
 
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
+| 2026-12-23 | en-US | ![](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-23 | zh-CN | ![](https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-23 | ja-JP | ![](https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-22 | en-US | ![](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-22 | zh-CN | ![](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-22 | ja-JP | ![](https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-22 | de-DE | ![](https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-22 | fr-FR | ![](https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-21 | en-US | ![](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-21 | zh-CN | ![](https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-21 | ja-JP | ![](https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-21 | de-DE | ![](https://www.bing.com/th?id=OHR.HolidayNeddick_DE-DE9346584589_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.HolidayNeddick_DE-DE9346584589_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-21 | fr-FR | ![](https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-20 | en-US | ![](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-20 | zh-CN | ![](https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
