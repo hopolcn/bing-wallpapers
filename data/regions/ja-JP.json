@@ -1,5 +1,19 @@
 [
   {
+    "id": "ja-JP:2026-12-24:56bbc0958e7b287543eee9db3576f17b",
+    "region": "ja-JP",
+    "date": "2026-12-24",
+    "title": "メリークリスマス！",
+    "copyright": "冬のトナカイ、ラップランド地方、フィンランド (© Oliver Borchert/Shutterstock)",
+    "copyrightLink": "https://www.bing.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9&form=hpcapt&filters=HpDate%3a%2220261224_1500%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%EF%BC%81",
+    "createdAt": "2026-12-24T21:15:37.200Z",
+    "updatedAt": "2026-12-24T21:15:37.200Z"
+  },
+  {
     "id": "ja-JP:2026-12-23:ed31cd0735260cb671a2823434d49788",
     "region": "ja-JP",
     "date": "2026-12-23",
@@ -11,7 +25,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%92%E5%BE%85%E3%81%A4%E5%A4%9C",
     "createdAt": "2026-12-23T21:17:09.981Z",
-    "updatedAt": "2026-12-23T21:17:09.981Z"
+    "updatedAt": "2026-12-24T21:15:37.205Z"
   },
   {
     "id": "ja-JP:2026-12-22:d832740872abfee3e6116d498e243997",
@@ -25,7 +39,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E5%85%89%E3%81%AB%E5%8C%85%E3%81%BE%E3%82%8C%E3%81%9F%E6%AD%B4%E5%8F%B2%E7%9A%84%E5%BB%BA%E7%89%A9",
     "createdAt": "2026-12-22T21:25:27.085Z",
-    "updatedAt": "2026-12-23T21:17:09.989Z"
+    "updatedAt": "2026-12-24T21:15:37.205Z"
   },
   {
     "id": "ja-JP:2026-12-21:c6dfa9de40dca5d8507974f7ae77c8e8",
@@ -39,7 +53,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%81%AF%E5%8F%B0%E3%82%92%E5%BD%A9%E3%82%8B%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AE%E5%85%89",
     "createdAt": "2026-12-21T22:59:03.282Z",
-    "updatedAt": "2026-12-23T21:17:09.989Z"
+    "updatedAt": "2026-12-24T21:15:37.205Z"
   },
   {
     "id": "ja-JP:2026-12-20:abc0937eeee304085e0a7d8ba3b00618",
@@ -53,7 +67,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E5%86%AC%E8%87%B3%E3%81%AE%E5%A4%95%E6%97%A5%E3%81%AB%E8%BC%9D%E3%81%8F%E6%A9%8B",
     "createdAt": "2026-12-20T19:58:46.370Z",
-    "updatedAt": "2026-12-23T21:17:09.989Z"
+    "updatedAt": "2026-12-24T21:15:37.205Z"
   },
   {
     "id": "ja-JP:2026-12-19:29ffa3e8d1a05921e60c927a9484789a",
@@ -67,7 +81,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E6%A5%B5%E5%A4%9C%E3%82%92%E5%BD%A9%E3%82%8B%E6%B8%A9%E3%81%8B%E3%81%AA%E5%85%89",
     "createdAt": "2026-12-19T19:47:26.852Z",
-    "updatedAt": "2026-12-23T21:17:09.989Z"
+    "updatedAt": "2026-12-24T21:15:37.205Z"
   },
   {
     "id": "ja-JP:2026-12-18:7a12de2550f6267ce25620e0171cb2c1",
@@ -81,7 +95,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%99%BD%E3%81%A8%E9%BB%92%E3%81%AE%E5%86%AC%E6%99%AF%E8%89%B2",
     "createdAt": "2026-12-18T20:29:06.181Z",
-    "updatedAt": "2026-12-23T21:17:09.989Z"
+    "updatedAt": "2026-12-24T21:15:37.205Z"
   },
   {
     "id": "ja-JP:2026-12-17:e419625782b1f6e099010ed6f1acb332",
@@ -95,7 +109,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E8%A9%A9%E4%BA%BA%E3%82%92%E9%AD%85%E4%BA%86%E3%81%97%E3%81%9F%E6%B8%AF%E7%94%BA",
     "createdAt": "2026-12-17T20:31:36.796Z",
-    "updatedAt": "2026-12-23T21:17:09.989Z"
+    "updatedAt": "2026-12-24T21:15:37.205Z"
   },
   {
     "id": "ja-JP:2026-12-16:f1f5aeafa91acb891b1ef3bab0a5ef33",
