@@ -1,5 +1,75 @@
 [
   {
+    "id": "en-US:2026-12-28:e0ccbade54fbea5947b69e071f72f037",
+    "region": "en-US",
+    "date": "2026-12-28",
+    "title": "Carved in sandstone",
+    "copyright": "Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)",
+    "copyrightLink": "https://www.bing.com/search?q=Gwalior+fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261228_0800%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Carved%20in%20sandstone",
+    "createdAt": "2026-12-29T00:36:42.369Z",
+    "updatedAt": "2026-12-29T00:36:42.369Z"
+  },
+  {
+    "id": "zh-CN:2026-12-28:732465df5b6f0e0e82158af88e04a684",
+    "region": "zh-CN",
+    "date": "2026-12-28",
+    "title": "初尝巧克力山",
+    "copyright": "巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=%E8%8F%B2%E5%BE%8B%E5%AE%BE%E8%96%84%E8%8D%B7%E5%B2%9B%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%B1%B1&form=hpcapt&mkt=zh-cn",
+    "imageUrl": "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=%E5%88%9D%E5%B0%9D%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%B1%B1",
+    "createdAt": "2026-12-29T00:36:42.369Z",
+    "updatedAt": "2026-12-29T00:36:42.369Z"
+  },
+  {
+    "id": "ja-JP:2026-12-28:f94ea6a010bd002e9b7b2de575830184",
+    "region": "ja-JP",
+    "date": "2026-12-28",
+    "title": "緑に包まれたチョコレートヒルズ",
+    "copyright": "チョコレートヒルズ、ボホール島、フィリピン (© Maciej Rutkowski/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88%E3%83%92%E3%83%AB%E3%82%BA+%E3%83%9C%E3%83%9B%E3%83%BC%E3%83%AB%E5%B3%B6+%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3&form=hpcapt&filters=HpDate%3a%2220261228_1500%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=%E7%B7%91%E3%81%AB%E5%8C%85%E3%81%BE%E3%82%8C%E3%81%9F%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88%E3%83%92%E3%83%AB%E3%82%BA",
+    "createdAt": "2026-12-29T00:36:42.369Z",
+    "updatedAt": "2026-12-29T00:36:42.369Z"
+  },
+  {
+    "id": "de-DE:2026-12-28:de0d415a236d49ab4c57446d08eb1ff4",
+    "region": "de-DE",
+    "date": "2026-12-28",
+    "title": "Hügel aus Schokolade",
+    "copyright": "Die Chocolate Hills auf Bohol, Philippinen (© Maciej Rutkowski/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=Chocolate+Hills%2c+Bohol%2c+Philippinen&form=hpcapt&filters=HpDate%3a%2220261228_2300%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=H%C3%BCgel%20aus%20Schokolade",
+    "createdAt": "2026-12-29T00:36:42.369Z",
+    "updatedAt": "2026-12-29T00:36:42.369Z"
+  },
+  {
+    "id": "fr-FR:2026-12-28:d05a81b13017ac942ecd0b56fb5e3f64",
+    "region": "fr-FR",
+    "date": "2026-12-28",
+    "title": "Un nom savoureux",
+    "copyright": "Chocolate Hills de Bohol, Philippines (© Maciej Rutkowski/Getty Images)",
+    "copyrightLink": "https://www.bing.com/search?q=les+Chocolate+Hills+Philippines&form=hpcapt&filters=HpDate%3a%2220261228_2300%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Un%20nom%20savoureux",
+    "createdAt": "2026-12-29T00:36:42.369Z",
+    "updatedAt": "2026-12-29T00:36:42.369Z"
+  },
+  {
     "id": "en-US:2026-12-27:79e40446a23f97bbe3aa835e1777ca82",
     "region": "en-US",
     "date": "2026-12-27",
@@ -11,7 +81,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Where%20icebergs%20are%20born",
     "createdAt": "2026-12-27T20:37:10.981Z",
-    "updatedAt": "2026-12-27T20:37:10.982Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "zh-CN:2026-12-27:400cd1f8fbc87b1d7af2f043e33d4b34",
@@ -25,7 +95,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%A0%82%E5%B2%A9%E4%B8%8A%E7%9A%84%E9%9B%95%E5%88%BB",
     "createdAt": "2026-12-27T20:37:10.982Z",
-    "updatedAt": "2026-12-27T20:37:10.982Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "ja-JP:2026-12-27:878f28dc538decfd2235a104c29ffdfc",
@@ -39,7 +109,35 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_JA-JP2910081555_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%A0%82%E5%B2%A9%E3%81%AB%E5%88%BB%E3%81%BE%E3%82%8C%E3%81%9F%E8%8A%B8%E8%A1%93",
     "createdAt": "2026-12-27T20:37:10.982Z",
-    "updatedAt": "2026-12-27T20:37:10.982Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
+  },
+  {
+    "id": "de-DE:2026-12-27:759e84bf237c81c04a19d00f3a078d07",
+    "region": "de-DE",
+    "date": "2026-12-27",
+    "title": "In Sandstein geschnitzt",
+    "copyright": "Sas-Bahu-Tempel, Festung von Gwalior, Madhya Pradesh, Indien (© ImagesofIndia/Shutterstock)",
+    "copyrightLink": "https://www.bing.com/search?q=Gwalior+Fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261227_2300%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_DE-DE9630445365_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_DE-DE9630445365_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_DE-DE9630445365_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=In%20Sandstein%20geschnitzt",
+    "createdAt": "2026-12-29T00:36:42.369Z",
+    "updatedAt": "2026-12-29T00:36:42.369Z"
+  },
+  {
+    "id": "fr-FR:2026-12-27:111d84de094722c624e74a4fa0735671",
+    "region": "fr-FR",
+    "date": "2026-12-27",
+    "title": "Sculpté dans le grès",
+    "copyright": "Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde (© ImagesofIndia/Shutterstock)",
+    "copyrightLink": "https://www.bing.com/search?q=Fort+de+Gwalior%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261227_2300%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=Sculpt%C3%A9%20dans%20le%20gr%C3%A8s",
+    "createdAt": "2026-12-29T00:36:42.369Z",
+    "updatedAt": "2026-12-29T00:36:42.369Z"
   },
   {
     "id": "en-US:2026-12-26:812aa80539282595af92436c41069d9e",
@@ -53,7 +151,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=A%20breath%20of%20fresh%20air",
     "createdAt": "2026-12-26T20:05:11.755Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "zh-CN:2026-12-26:750585845c2b984c61cd1a35bfb68e08",
@@ -67,7 +165,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E5%86%B0%E5%B1%B1%E8%AF%9E%E7%94%9F%E7%9A%84%E5%9C%B0%E6%96%B9",
     "createdAt": "2026-12-26T20:05:11.755Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "ja-JP:2026-12-26:e117bed14410e46d8597a1fb2de8fd73",
@@ -81,7 +179,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.GreenlandAurora_JA-JP2581286981_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E5%B7%A8%E5%A4%A7%E3%81%AA%E6%B0%B7%E5%B1%B1%E3%81%8C%E7%94%9F%E3%81%BE%E3%82%8C%E3%82%8B%E5%A0%B4%E6%89%80",
     "createdAt": "2026-12-26T20:05:11.755Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "de-DE:2026-12-26:de8c024e0ed0dca2eb807851bf40b5d8",
@@ -95,7 +193,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.GreenlandAurora_DE-DE0739311576_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Wo%20Eisberge%20entstehen",
     "createdAt": "2026-12-27T20:37:10.982Z",
-    "updatedAt": "2026-12-27T20:37:10.982Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "fr-FR:2026-12-26:ab4b41983e781feb27f82ec7bcab3e09",
@@ -109,7 +207,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=L%C3%A0%20o%C3%B9%20naissent%20les%20icebergs",
     "createdAt": "2026-12-27T20:37:10.982Z",
-    "updatedAt": "2026-12-27T20:37:10.982Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "en-US:2026-12-25:73ff5ae413c7f1f50a79c3536ff76a55",
@@ -123,7 +221,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Happy%20holidays!",
     "createdAt": "2026-12-25T21:17:05.320Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "zh-CN:2026-12-25:435b79599448bf3479881f52f8391671",
@@ -137,7 +235,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E5%8E%BB%E6%88%B7%E5%A4%96%E9%80%8F%E9%80%8F%E6%B0%94",
     "createdAt": "2026-12-25T21:17:05.320Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "ja-JP:2026-12-25:04c40076c2ae50a4406fab90471ab542",
@@ -151,7 +249,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_JA-JP2281790754_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E5%86%AC%E3%81%AE%E6%BE%84%E3%82%93%E3%81%A0%E7%A9%BA%E6%B0%97%E3%82%92%E6%84%9F%E3%81%98%E3%81%A6",
     "createdAt": "2026-12-25T21:17:05.320Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "de-DE:2026-12-25:a59f23aa2678d59dc17e3e1beb170c91",
@@ -165,7 +263,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_DE-DE0035073771_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Frische%20Winterluft",
     "createdAt": "2026-12-26T20:05:11.755Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "fr-FR:2026-12-25:900ab6b6d508a9629fd5ad97067aaadb",
@@ -179,7 +277,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_FR-FR9458472631_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Bouff%C3%A9e%20d%E2%80%99air%20frais",
     "createdAt": "2026-12-26T20:05:11.755Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "en-US:2026-12-24:9a2a58a64432c562f411e68dfe468343",
@@ -193,7 +291,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q='Twas%20the%20night%20before%20Christmas",
     "createdAt": "2026-12-24T21:15:37.200Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "zh-CN:2026-12-24:a36cc962e28a6a1cd00c9b8bfb87587d",
@@ -207,7 +305,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E8%8A%82%E6%97%A5%E5%BF%AB%E4%B9%90%EF%BC%81",
     "createdAt": "2026-12-24T21:15:37.200Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "ja-JP:2026-12-24:56bbc0958e7b287543eee9db3576f17b",
@@ -221,7 +319,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%EF%BC%81",
     "createdAt": "2026-12-24T21:15:37.200Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "de-DE:2026-12-24:506f5fbdf430b47b7a524e6fd4330e86",
@@ -235,7 +333,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_DE-DE9024883201_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Frohe%20Feiertage!",
     "createdAt": "2026-12-25T21:17:05.320Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "fr-FR:2026-12-24:6551f5f05dd122fb74b116c5ad939856",
@@ -249,7 +347,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_FR-FR8976128323_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Joyeuses%20f%C3%AAtes%20!",
     "createdAt": "2026-12-25T21:17:05.320Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "en-US:2026-12-23:16c9dc462409acf354fd400f35b46e13",
@@ -263,7 +361,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Wrapped%20in%20lights",
     "createdAt": "2026-12-23T21:17:09.980Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "zh-CN:2026-12-23:95a18bf83ee9afde66e22ca0c2faee8b",
@@ -277,7 +375,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E8%8A%82%E5%89%8D%E5%A4%9C",
     "createdAt": "2026-12-23T21:17:09.981Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "ja-JP:2026-12-23:ed31cd0735260cb671a2823434d49788",
@@ -291,7 +389,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%92%E5%BE%85%E3%81%A4%E5%A4%9C",
     "createdAt": "2026-12-23T21:17:09.981Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "de-DE:2026-12-23:bbb91843fcc4a1b6680ba2873b128f33",
@@ -305,7 +403,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SantaStockings_DE-DE3974923242_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Stille%20Nacht",
     "createdAt": "2026-12-24T21:15:37.200Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "fr-FR:2026-12-23:b9540476dff8c020125aa7ac6a100b2d",
@@ -319,7 +417,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=La%20nuit%20la%20plus%20longue",
     "createdAt": "2026-12-24T21:15:37.200Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "en-US:2026-12-22:00583d89cc034422570739a006f5496d",
@@ -333,7 +431,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=A%20nub%20of%20holiday%20magic",
     "createdAt": "2026-12-22T21:25:27.085Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "zh-CN:2026-12-22:002d168a2611083d37a3834c29ec3641",
@@ -347,7 +445,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E6%8A%AB%E4%B8%8A%E7%92%80%E7%92%A8%E7%81%AF%E9%A5%B0",
     "createdAt": "2026-12-22T21:25:27.085Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "ja-JP:2026-12-22:d832740872abfee3e6116d498e243997",
@@ -361,7 +459,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E5%85%89%E3%81%AB%E5%8C%85%E3%81%BE%E3%82%8C%E3%81%9F%E6%AD%B4%E5%8F%B2%E7%9A%84%E5%BB%BA%E7%89%A9",
     "createdAt": "2026-12-22T21:25:27.085Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "de-DE:2026-12-22:70ad36f9b945743514d7523a34fce442",
@@ -375,7 +473,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_DE-DE0359548156_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=In%20Licht%20geh%C3%BCllt",
     "createdAt": "2026-12-23T21:17:09.981Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "fr-FR:2026-12-22:33fa6d8576c48ae53f2eaf0cace13577",
@@ -389,7 +487,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Envelopp%C3%A9%20de%20lumi%C3%A8res",
     "createdAt": "2026-12-23T21:17:09.981Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "en-US:2026-12-21:005a5e2665a35c9a64ed78c280864490",
@@ -403,7 +501,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Golden%20light%20on%20the%20longest%20night",
     "createdAt": "2026-12-21T22:59:03.282Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "zh-CN:2026-12-21:4eee9ee68676cb574e3896d17a9a52a3",
@@ -417,7 +515,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E6%9C%80%E9%95%BF%E4%B9%8B%E5%A4%9C%E7%9A%84%E9%87%91%E8%89%B2%E5%85%89%E8%8A%92",
     "createdAt": "2026-12-21T22:59:03.282Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "ja-JP:2026-12-21:c6dfa9de40dca5d8507974f7ae77c8e8",
@@ -431,7 +529,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=%E7%81%AF%E5%8F%B0%E3%82%92%E5%BD%A9%E3%82%8B%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AE%E5%85%89",
     "createdAt": "2026-12-21T22:59:03.282Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "de-DE:2026-12-21:97179572fc96893846918d49aaf6c5a1",
@@ -445,7 +543,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_DE-DE9346584589_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Licht%20im%20Dunkel",
     "createdAt": "2026-12-22T21:25:27.086Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "fr-FR:2026-12-21:144785082a3973014126340fa0178cbb",
@@ -459,7 +557,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Cap%20sur%20la%20lumi%C3%A8re",
     "createdAt": "2026-12-22T21:25:27.086Z",
-    "updatedAt": "2026-12-27T20:37:10.988Z"
+    "updatedAt": "2026-12-29T00:36:42.375Z"
   },
   {
     "id": "en-US:2026-12-20:a71a13cf936c4862d966da34e66f1cb0",
