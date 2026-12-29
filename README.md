@@ -4,16 +4,19 @@
 
 ## 今日壁纸
 
-[![Carved in sandstone](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![A taste of the Chocolate Hills](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-**日期：** 2026-12-28
+**日期：** 2026-12-29
 **区域：** en-US
-**描述：** Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)
+**描述：** Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)
 
 ## 最新壁纸
 
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
+| 2026-12-29 | en-US | ![](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-29 | zh-CN | ![](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-29 | ja-JP | ![](https://www.bing.com/th?id=OHR.CastleCalascio_JA-JP4189662700_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CastleCalascio_JA-JP4189662700_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-28 | en-US | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-28 | zh-CN | ![](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-28 | ja-JP | ![](https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
@@ -21,9 +24,6 @@
 | 2026-12-28 | fr-FR | ![](https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-27 | en-US | ![](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-27 | zh-CN | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-27 | ja-JP | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_JA-JP2910081555_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.GwaliorTemple_JA-JP2910081555_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-27 | de-DE | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_DE-DE9630445365_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.GwaliorTemple_DE-DE9630445365_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-27 | fr-FR | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
