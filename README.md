@@ -4,26 +4,26 @@
 
 ## 今日壁纸
 
-[![A taste of the Chocolate Hills](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+[![A fortress in the sky](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-**日期：** 2026-12-29
+**日期：** 2026-12-30
 **区域：** en-US
-**描述：** Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)
+**描述：** Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)
 
 ## 最新壁纸
 
 | 日期 | 区域 | 预览 | 下载 |
 |---|---|---|---|
+| 2026-12-30 | en-US | ![](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-30 | zh-CN | ![](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-30 | ja-JP | ![](https://www.bing.com/th?id=OHR.LondonNYE_JA-JP4365105791_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.LondonNYE_JA-JP4365105791_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-30 | de-DE | ![](https://www.bing.com/th?id=OHR.LondonNYE_DE-DE7304061780_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.LondonNYE_DE-DE7304061780_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-30 | fr-FR | ![](https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.LondonNYE_FR-FR8145249590_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-29 | en-US | ![](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-29 | zh-CN | ![](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 | 2026-12-29 | ja-JP | ![](https://www.bing.com/th?id=OHR.CastleCalascio_JA-JP4189662700_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CastleCalascio_JA-JP4189662700_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-28 | en-US | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-28 | zh-CN | ![](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-28 | ja-JP | ![](https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-28 | de-DE | ![](https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-28 | fr-FR | ![](https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-27 | en-US | ![](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
-| 2026-12-27 | zh-CN | ![](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-29 | de-DE | ![](https://www.bing.com/th?id=OHR.CastleCalascio_DE-DE8947920083_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CastleCalascio_DE-DE8947920083_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
+| 2026-12-29 | fr-FR | ![](https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) | [4K](https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) |
 
 ## 项目说明
 
