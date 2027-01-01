@@ -1,5 +1,19 @@
 [
   {
+    "id": "en-US:2027-01-01:684fcdaa69948bf40431761941b43155",
+    "region": "en-US",
+    "date": "2027-01-01",
+    "title": "New Year naps",
+    "copyright": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)",
+    "copyrightLink": "https://www.bing.com/search?q=New+Year%27s+Day&form=hpcapt&filters=HpDate%3a%2220270101_0800%22",
+    "imageUrl": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "downloadUrl": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+    "thumbnailUrl": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
+    "sourceUrl": "https://www.bing.com/search?q=New%20Year%20naps",
+    "createdAt": "2027-01-01T22:12:40.705Z",
+    "updatedAt": "2027-01-01T22:12:40.705Z"
+  },
+  {
     "id": "en-US:2026-12-31:f9e0c03ab4fa27b131bb624e1c6a8ec1",
     "region": "en-US",
     "date": "2026-12-31",
@@ -11,7 +25,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Goodbye%202026!",
     "createdAt": "2026-12-31T21:51:02.467Z",
-    "updatedAt": "2026-12-31T21:51:02.467Z"
+    "updatedAt": "2027-01-01T22:12:40.712Z"
   },
   {
     "id": "en-US:2026-12-30:a1d25cc5959bf6045eea819b33caba53",
@@ -25,7 +39,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=A%20fortress%20in%20the%20sky",
     "createdAt": "2026-12-30T23:55:30.824Z",
-    "updatedAt": "2026-12-31T21:51:02.473Z"
+    "updatedAt": "2027-01-01T22:12:40.712Z"
   },
   {
     "id": "en-US:2026-12-29:6dc403aa0d9482dd4ffb864844ce5581",
@@ -39,7 +53,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=A%20taste%20of%20the%20Chocolate%20Hills",
     "createdAt": "2026-12-29T22:11:34.822Z",
-    "updatedAt": "2026-12-31T21:51:02.473Z"
+    "updatedAt": "2027-01-01T22:12:40.712Z"
   },
   {
     "id": "en-US:2026-12-28:e0ccbade54fbea5947b69e071f72f037",
@@ -53,7 +67,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Carved%20in%20sandstone",
     "createdAt": "2026-12-29T00:36:42.369Z",
-    "updatedAt": "2026-12-31T21:51:02.473Z"
+    "updatedAt": "2027-01-01T22:12:40.712Z"
   },
   {
     "id": "en-US:2026-12-27:79e40446a23f97bbe3aa835e1777ca82",
@@ -67,7 +81,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Where%20icebergs%20are%20born",
     "createdAt": "2026-12-27T20:37:10.981Z",
-    "updatedAt": "2026-12-31T21:51:02.473Z"
+    "updatedAt": "2027-01-01T22:12:40.712Z"
   },
   {
     "id": "en-US:2026-12-26:812aa80539282595af92436c41069d9e",
@@ -81,7 +95,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=A%20breath%20of%20fresh%20air",
     "createdAt": "2026-12-26T20:05:11.755Z",
-    "updatedAt": "2026-12-31T21:51:02.473Z"
+    "updatedAt": "2027-01-01T22:12:40.712Z"
   },
   {
     "id": "en-US:2026-12-25:73ff5ae413c7f1f50a79c3536ff76a55",
@@ -95,7 +109,7 @@
     "thumbnailUrl": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4",
     "sourceUrl": "https://www.bing.com/search?q=Happy%20holidays!",
     "createdAt": "2026-12-25T21:17:05.320Z",
-    "updatedAt": "2026-12-31T21:51:02.473Z"
+    "updatedAt": "2027-01-01T22:12:40.712Z"
   },
   {
     "id": "en-US:2026-12-24:9a2a58a64432c562f411e68dfe468343",
